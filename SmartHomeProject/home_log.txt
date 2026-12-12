@@ -1,0 +1,105 @@
+Mon May 11 21:06:42 EEST 2026 - TV: Volume is now 40
+Mon May 11 21:07:09 EEST 2026 - TV: Volume is now 80
+Mon May 11 21:08:52 EEST 2026 - TV: Volume is now 40
+Tue May 12 02:26:41 EEST 2026 - TV: Volume is now 30
+Sat May 16 14:28:52 EEST 2026 - [Lights] Lights: hbo set to on
+Sat May 16 14:29:46 EEST 2026 - [Lights] Lights: 3 set to 3
+[THERMOSTAT] Living Room Thermostat: Unknown command.
+[TV] Living Room TV: Channel set to Sports Channel
+[THERMOSTAT] Living Room Thermostat: Unknown command.
+[THERMOSTAT] Living Room Thermostat: Temperature safely set to 20C
+[THERMOSTAT] Error: Temperature 35C is out of realistic range (15C - 30C).
+[LIGHTS] Error: Unknown Light Command.
+[LIGHTS] Bedroom Light is now ON.
+[TV] Living Room TV: Volume set to 22
+[TV] Living Room TV: Channel set to Movie Channel
+[TV] Living Room TV: Channel set to Movie Channel
+[LIGHTS] SUCCESS: Kitchen light is now ON.
+[THERMOSTAT] Living Room Thermostat: Temperature safely set to 20C
+[TV] Error: Channel does not exist.
+[THERMOSTAT] Error: Temperature 40404C is out of realistic range (15C - 30C).
+[TV] Living Room TV: Volume set to 80
+[THERMOSTAT] Error: Temperature 65C is out of realistic range (15C - 30C).
+[LIGHTS] Error: Unknown Light Command sent to server.
+[LIGHTS] Error: Unknown Light Command sent to server.
+[LIGHTS] SUCCESS: Bedroom light is now ON.
+[TV] Living Room TV: Channel set to Movie Channel
+[THERMOSTAT] Living Room Thermostat: Temperature safely set to 22C
+[THERMOSTAT] Living Room Thermostat: Temperature safely set to 23C
+[THERMOSTAT] Error: Temperature 33C is out of realistic range (15C - 30C).
+[TV] Living Room TV: Channel set to Sports Channel
+[TV] Living Room TV: Volume set to 90
+[LIGHTS] SUCCESS: Bedroom light is now ON.
+[TV] Error: Living Room TV is currently OFF. Please turn it on first.
+[TV] Error: Living Room TV is currently OFF. Please turn it on first.
+[TV] SUCCESS: Living Room TV is now OFF (Closed).
+[TV] SUCCESS: Living Room TV is now ON. You can now change volume or channels.
+[TV] Living Room TV: Channel set to Sports Channel
+[TV] Living Room TV: Volume set to 30
+[TV] SUCCESS: Living Room TV is now ON. You can now change volume or channels.
+[TV] Error: Channel does not exist.
+[TV] Living Room TV: Volume set to 1
+[TV] SUCCESS: Living Room TV is now ON. You can now change volume or channels.
+[TV] Error: Channel does not exist.
+[TV] Error: Volume must be 0-100.
+[TV] SUCCESS: Living Room TV is now ON. You can now change volume or channels.
+[TV] Error: Channel does not exist.
+[TV] SUCCESS: Living Room TV is now ON. You can now change volume or channels.
+[TV] SUCCESS: Living Room TV is now OFF (Closed).
+[TV] SUCCESS: Living Room TV is now ON. You can now change volume or channels.
+[TV] Living Room TV: Channel set to Movie Channel
+[TV] Error: Volume must be 0-100.
+[THERMOSTAT] SUCCESS: Living Room Thermostat is now ON. You can now set the temperature.
+[THERMOSTAT] Error: Temperature 34C is out of realistic range (15C - 30C).
+[THERMOSTAT] SUCCESS: Living Room Thermostat is now OFF (Closed).
+[THERMOSTAT] SUCCESS: Living Room Thermostat is now ON. You can now set the temperature.
+[THERMOSTAT] Living Room Thermostat: Temperature safely set to 30C
+[LIGHTS] SUCCESS: Living Room light is now ON.
+[TV] SUCCESS: Living Room TV is now ON. You can now change volume or channels.
+[THERMOSTAT] SUCCESS: Living Room Thermostat is now ON. You can now set the temperature.
+[THERMOSTAT] Error: Temperature 33C is out of realistic range (15C - 30C).
+[TV] SUCCESS: Living Room TV is now ON. You can now change volume or channels.
+[TV] Living Room TV: Channel set to Sports Channel
+[TV] Living Room TV: Volume set to 30
+[THERMOSTAT] SUCCESS: Living Room Thermostat is now ON. You can now set the temperature.
+[THERMOSTAT] Living Room Thermostat: Temperature safely set to 17C
+[TV] SUCCESS: Living Room TV is now ON. You can now change volume or channels.
+[TV] Living Room TV: Channel set to Movie Channel
+[TV] Living Room TV: Volume set to 60
+[THERMOSTAT] SUCCESS: Living Room Thermostat is now ON. You can now set the temperature.
+[THERMOSTAT] Living Room Thermostat: Temperature safely set to 20C
+[TV] SUCCESS: Living Room TV is now ON. You can now change volume or channels.
+[TV] Living Room TV: Channel set to Sports Channel
+[TV] Living Room TV: Volume set to 50
+[THERMOSTAT] SUCCESS: Living Room Thermostat is now ON. You can now set the temperature.
+[THERMOSTAT] Living Room Thermostat: Temperature safely set to 30C
+[LIGHTS] SUCCESS: Kitchen light is now ON.
+[TV] SUCCESS: Living Room TV is now OFF (Closed).
+[TV] SUCCESS: Living Room TV is now ON. You can now change volume or channels.
+[TV] Living Room TV: Channel set to Movie Channel
+[TV] Living Room TV: Volume set to 70
+[THERMOSTAT] SUCCESS: Living Room Thermostat is now ON. You can now set the temperature.
+[THERMOSTAT] Living Room Thermostat: Temperature safely set to 20C
+[THERMOSTAT] SUCCESS: Living Room Thermostat is now OFF (Closed).
+[THERMOSTAT] SUCCESS: Living Room Thermostat is now OFF (Closed).
+[LIGHTS] SUCCESS: Bedroom light is now ON.
+[TV] SUCCESS: Living Room TV is now OFF (Closed).
+[TV] SUCCESS: Living Room TV is now ON. You can now change volume or channels.
+[TV] SUCCESS: Living Room TV is now ON. You can now change volume or channels.
+[TV] Living Room TV: Channel set to Movie Channel
+[TV] Error: Volume must be 0-100.
+[TV] SUCCESS: Living Room TV is now ON. You can now change volume or channels.
+[TV] Living Room TV: Channel set to Sports Channel
+[TV] Living Room TV: Volume set to 30
+[THERMOSTAT] SUCCESS: Living Room Thermostat is now ON. You can now set the temperature.
+[THERMOSTAT] Living Room Thermostat: Temperature safely set to 20C
+[THERMOSTAT] SUCCESS: Living Room Thermostat is now OFF (Closed).
+[LIGHTS] SUCCESS: Bathroom light is now ON.
+[TV] SUCCESS: Living Room TV is now ON. You can now change volume or channels.
+[TV] Living Room TV: Channel set to Movie Channel
+[TV] Living Room TV: Volume set to 99
+[THERMOSTAT] SUCCESS: Living Room Thermostat is now ON. You can now set the temperature.
+[THERMOSTAT] Error: Temperature 99C is out of realistic range (15C - 30C).
+[TV] SUCCESS: Living Room TV is now ON. You can now change volume or channels.
+[TV] Living Room TV: Channel set to News Channel
+[TV] Living Room TV: Volume set to 30
